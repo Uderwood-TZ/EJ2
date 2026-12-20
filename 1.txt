@@ -1,0 +1,339 @@
+Evaluation minors for \pi_j(v)=(v-h)^j
+0=\pi_{2}(v)-\pi_{1}(v)\pi_{1}(v)
+0=\pi_{3}(v)-\pi_{1}(v)\pi_{2}(v)
+0=\pi_{4}(v)-\pi_{1}(v)\pi_{3}(v)
+0=\pi_{4}(v)-\pi_{2}(v)\pi_{2}(v)
+0=\pi_{5}(v)-\pi_{2}(v)\pi_{3}(v)
+0=\pi_{6}(v)-\pi_{3}(v)\pi_{3}(v)
+
+Translated moments
+0=b_{0}-\mu_{0}
+0=b_{1}-\left(\mu_{1}-h \mu_{0}\right)
+0=b_{2}-\left(\mu_{2}-2 h \mu_{1}+h^{2} \mu_{0}\right)
+0=b_{3}-\left(\mu_{3}-3 h \mu_{2}+3 h^{2} \mu_{1}-h^{3} \mu_{0}\right)
+0=b_{4}-\left(\mu_{4}-4 h \mu_{3}+6 h^{2} \mu_{2}-4 h^{3} \mu_{1}+h^{4} \mu_{0}\right)
+0=b_{5}-\left(\mu_{5}-5 h \mu_{4}+10 h^{2} \mu_{3}-10 h^{3} \mu_{2}+5 h^{4} \mu_{1}-h^{5} \mu_{0}\right)
+0=b_{6}-\left(\mu_{6}-6 h \mu_{5}+15 h^{2} \mu_{4}-20 h^{3} \mu_{3}+15 h^{4} \mu_{2}-6 h^{5} \mu_{1}+h^{6} \mu_{0}\right)
+
+Border row
+0=(r_h)_{0}-1
+0=(r_h)_{1}-\left(1-h\right)
+0=(r_h)_{2}-\left(1-2 h+h^{2}\right)
+0=(r_h)_{3}-\left(1-3 h+3 h^{2}-h^{3}\right)
+
+Border column
+0=F_{h,0}(z)-z
+0=F_{h,1}(z)-\left(\frac{z^{3}}{3}-h z\right)
+0=F_{h,2}(z)-\left(\frac{z^{5}}{5}-\frac{2 h z^{3}}{3}+h^{2} z\right)
+0=F_{h,3}(z)-\left(\frac{z^{7}}{7}-\frac{3 h z^{5}}{5}+h^{2} z^{3}-h^{3} z\right)
+
+Inverse translation
+0=[T(-h)T(h)]_{10}=h-h
+0=[T(-h)T(h)]_{20}=h^{2}-2 h^{2}+h^{2}
+0=[T(-h)T(h)]_{21}=2 h-2 h
+0=[T(-h)T(h)]_{30}=h^{3}-3 h^{3}+3 h^{3}-h^{3}
+0=[T(-h)T(h)]_{31}=3 h^{2}-6 h^{2}+3 h^{2}
+0=[T(-h)T(h)]_{32}=3 h-3 h
+
+Signed cofactors
+0=C_{20}-b_{2}
+0=C_{21}+b_{1}
+0=C_{30}-\left(b_{2} b_{4} - b_{3}^{2}\right)
+0=C_{31}-\left(- b_{1} b_{4} + b_{2} b_{3}\right)
+0=C_{32}-\left(b_{1} b_{3} - b_{2}^{2}\right)
+0=C_{40}-\left(b_{2} b_{4} b_{6} - b_{2} b_{5}^{2} - b_{3}^{2} b_{6} + 2 b_{3} b_{4} b_{5} - b_{4}^{3}\right)
+0=C_{41}-\left(- b_{1} b_{4} b_{6} + b_{1} b_{5}^{2} + b_{2} b_{3} b_{6} - b_{2} b_{4} b_{5} - b_{3}^{2} b_{5} + b_{3} b_{4}^{2}\right)
+0=C_{42}-\left(b_{1} b_{3} b_{6} - b_{1} b_{4} b_{5} - b_{2}^{2} b_{6} + b_{2} b_{3} b_{5} + b_{2} b_{4}^{2} - b_{3}^{2} b_{4}\right)
+0=C_{43}-\left(- b_{1} b_{3} b_{5} + b_{1} b_{4}^{2} + b_{2}^{2} b_{5} - 2 b_{2} b_{3} b_{4} + b_{3}^{3}\right)
+
+Expansion along the border
+0=\det B_h^{[2]}-\bigl(b_{0}C_{20}+b_{1}C_{21}\bigr)
+0=Q^{[2]}(z)-\left.(F_{1,0}(z)C_{20}+F_{1,1}(z)C_{21})\right|_{h=1}
+0=\det B_h^{[3]}-\bigl(b_{0}C_{30}+b_{1}C_{31}+b_{2}C_{32}\bigr)
+0=Q^{[3]}(z)-\left.(F_{1,0}(z)C_{30}+F_{1,1}(z)C_{31}+F_{1,2}(z)C_{32})\right|_{h=1}
+0=\det B_h^{[4]}-\bigl(b_{0}C_{40}+b_{1}C_{41}+b_{2}C_{42}+b_{3}C_{43}\bigr)
+0=Q^{[4]}(z)-\left.(F_{1,0}(z)C_{40}+F_{1,1}(z)C_{41}+F_{1,2}(z)C_{42}+F_{1,3}(z)C_{43})\right|_{h=1}
+
+Ordinary and bordered determinants
+0=\det B_h^{[2]}-\det B_0^{[2]}
+0=\det \mathscr B_h^{[2]}-\det \mathscr B_0^{[2]}
+0=\det B_h^{[3]}-\det B_0^{[3]}
+0=\det \mathscr B_h^{[3]}-\det \mathscr B_0^{[3]}
+0=\det B_h^{[4]}-\det B_0^{[4]}
+0=\det \mathscr B_h^{[4]}-\det \mathscr B_0^{[4]}
+
+Translation derivatives at n=4
+0=\partial_h (r_h)_{1}+(r_h)_{0}
+0=\partial_h F_{h,1}(z)+F_{h,0}(z)
+0=\partial_h (r_h)_{2}+2(r_h)_{1}
+0=\partial_h F_{h,2}(z)+2 F_{h,1}(z)
+0=\partial_h (r_h)_{3}+3(r_h)_{2}
+0=\partial_h F_{h,3}(z)+3 F_{h,2}(z)
+0=\partial_h b_{1}+b_{0}
+0=\partial_h b_{2}+2 b_{1}
+0=\partial_h b_{3}+3 b_{2}
+0=\partial_h b_{4}+4 b_{3}
+0=\partial_h b_{5}+5 b_{4}
+0=\partial_h b_{6}+6 b_{5}
+
+Complex equation after clearing denominators
+\mathcal D=D_Q^4\overline{D_Q}\left[(\mathcal E+\overline{\mathcal E})\mathcal L\mathcal E-2\Gamma(\mathcal E,\mathcal E)\right],\qquad D_Q=U_Q+W_Q\ne0
+\mathcal D_0=D_Q^4\overline{D_Q}(\mathcal E+\overline{\mathcal E})\mathcal L\mathcal E
+
+Ernst equation at (n,q,x,y,h)=(1,\frac{3}{5},\frac{\sqrt{34}}{5},\frac{3}{5},1)
+0=\operatorname{Re}\,\mathcal D
+0=\operatorname{Im}\,\mathcal D
+0=(x^2-1)+(1-y^2)(\mathcal E_y/\mathcal E_x)^2=\frac{9}{25}-\frac{9}{25}
+0=|\nabla_{\rm W}f|^2-|\nabla_{\rm W}\psi|^2
+0=\nabla_{\rm W} f\cdot\nabla_{\rm W}\psi
+
+Ernst equation at (n,q,x,y,h)=(3,- \frac{\sqrt{2}}{2},\frac{\sqrt{7}}{2},\frac{1}{2},- \frac{2}{3})
+0=\operatorname{Re}\,\mathcal D
+0=\operatorname{Im}\,\mathcal D
+0=(x^2-1)+(1-y^2)(\mathcal E_y/\mathcal E_x)^2=\frac{3}{4}-\frac{3}{4}
+0=|\nabla_{\rm W}f|^2-|\nabla_{\rm W}\psi|^2
+0=\nabla_{\rm W} f\cdot\nabla_{\rm W}\psi
+
+Ernst equation at (n,q,x,y,h)=(4,- \frac{3}{5},\frac{5}{3},0,0)
+0=\frac{\operatorname{Re}\,\mathcal D}{\operatorname{Re}\,\mathcal D_0}=\frac{81109330694200324394632940357153810575-22386056167962376980254247311845024927744+22304946837268176655859614371487871117169}{81109330694200324394632940357153810575}
+0=\operatorname{Im}\,\mathcal D
+
+Ernst equation at (n,q,x,y,h)=(4,0,\frac{7}{4},- \frac{7}{8},\frac{3}{7})
+0=\frac{\operatorname{Re}\,\mathcal D}{\operatorname{Re}\,\mathcal D_0}=1-1
+0=\operatorname{Im}\,\mathcal D
+
+Ernst equation at (n,q,x,y,h)=(2,- \frac{\sqrt{2}}{4} + \frac{\sqrt{6}}{4},\frac{\sqrt{73}}{7},\frac{5}{7},0)
+0=\operatorname{Re}\,\mathcal D
+0=\operatorname{Im}\,\mathcal D
+0=(x^2-1)+(1-y^2)(\mathcal E_y/\mathcal E_x)^2=\frac{24}{49}-\frac{24}{49}
+0=|\nabla_{\rm W}f|^2-|\nabla_{\rm W}\psi|^2
+0=\nabla_{\rm W} f\cdot\nabla_{\rm W}\psi
+
+Ernst equation at (n,q,x,y,h)=(2,- \frac{\sqrt{2}}{4} + \frac{\sqrt{6}}{4},\frac{\sqrt{89}}{7},\frac{3}{7},1)
+0=\operatorname{Re}\,\mathcal D
+0=\operatorname{Im}\,\mathcal D
+0=(x^2-1)+(1-y^2)(\mathcal E_y/\mathcal E_x)^2=\frac{40}{49}-\frac{40}{49}
+0=|\nabla_{\rm W}f|^2-|\nabla_{\rm W}\psi|^2
+0=\nabla_{\rm W} f\cdot\nabla_{\rm W}\psi
+
+Endpoint weights with 3\delta_\pm=2(z^2-1)
+0=Z-\frac{z^2+1}{2z}=\frac{(z^2-1)[3\delta_\pm-2(z^2-1)]}{2z(2+3\delta_\pm)}
+
+Unequal weights at C_+=1, C_-=4, x=\sqrt{3/2}, y=1/\sqrt2, q=1/\sqrt5
+0=\det B_{1,w}+\frac{1}{25}
+0=W_w-\frac{2}{15}
+0=\Gamma(\xi_w,\xi_w)-\frac{27}{160}
+0=\mathcal L\xi_w
+0=\mathcal R_w+\frac{27\overline{\xi_w}}{20(\xi_w+1)^3(\overline{\xi_w}+1)}
+\mathcal R_w=(\mathcal E_w+\overline{\mathcal E_w})\mathcal L\mathcal E_w-2\Gamma(\mathcal E_w,\mathcal E_w)\ne 0
+
+Kerr
+0=\mathcal L\xi-2\overline{\xi}
+0=\Gamma(\xi,\xi)-|\xi|^2+1\qquad(p^2+q^2=1)
+
+Tomimatsu-Sato at n=2
+0=6pQ(x)-UA_x+VA_y
+0=6qQ(y)-UA_y-VA_x
+0=3Q(1)-A_x^2-A_y^2
+
+Static potentials
+0=\mathcal E_{1}\big|_{q=0}-\left(\frac{x-1}{x+1}\right)^{1}
+0=\mathcal E_{2}\big|_{q=0}-\left(\frac{x-1}{x+1}\right)^{2}
+0=\mathcal E_{3}\big|_{q=0}-\left(\frac{x-1}{x+1}\right)^{3}
+0=\mathcal E_{4}\big|_{q=0}-\left(\frac{x-1}{x+1}\right)^{4}
+
+Far field at p=4/5, q=3/5
+0=[x^{-1}]\mathcal E_{1}+\frac{5}{2}
+0=[x^{-2}]\mathcal E_{1}-\left(- \frac{15 \mathrm{i} y}{8} + \frac{25}{8}\right)
+0=[x^{-1}]\mathcal E_{2}+5
+0=[x^{-2}]\mathcal E_{2}-\left(- \frac{15 \mathrm{i} y}{2} + \frac{25}{2}\right)
+0=[x^{-1}]\mathcal E_{3}+\frac{15}{2}
+0=[x^{-2}]\mathcal E_{3}-\left(- \frac{135 \mathrm{i} y}{8} + \frac{225}{8}\right)
+0=[x^{-1}]\mathcal E_{4}+10
+0=[x^{-2}]\mathcal E_{4}-\left(- 30 \mathrm{i} y + 50\right)
+
+Cosgrove-Dale equation for 1\leq n\leq 4, \tau\ne0
+0=H-\eta(1+\eta)\tau_\eta/\tau+n^2\eta
+0=[\eta(1+\eta)H'']^2-4H'(\eta H'-H)[H-(1+\eta)H'-n^2]
+
+Field derivatives at p=4/5, q=3/5, 1\leq n\leq4
+(x,y)\in\{(5/3,2/5),(7/5,-2/7)\}
+0=\operatorname{Re}(\mathcal E_x\overline{\mathcal E_y})
+0=4 f^2 H-X^2|\mathcal E_x|^2+Xd|\mathcal E_y|^2
+0=4 f^2 H'+d^2|\mathcal E_y|^2
+
+Determinant identities for 1\le n\le7
+0=(1+\lambda)\mathcal C(0,0)-(1+\eta)\tau_\eta+n^2\tau
+0=\lambda\mathcal C(-1,-1)-\eta\tau_\eta+n^2\tau
+0=\eta(1+\eta)(\tau_\eta^2-\tau\tau_{\eta\eta})-(1+2\eta)\tau\tau_\eta+n^2\tau^2-\lambda(1+\lambda)S(-1)^2
+
+Reduced determinants for 2\le n\le 7
+0=\mathcal C(0,0)\mathcal C(-1,-1)-S(-1)^2-\tau D_{n-2}
+0=\eta(1+\eta)\tau_{\eta\eta}-(n^2-1)(1+2\eta)\tau_\eta+n^2(n^2-1)\tau-\lambda(1+\lambda)D_{n-2}
+0=D_{n-2}(\eta,0)-\left[\eta(1+\eta)\tau_{\eta\eta\lambda}-(n^2-1)(1+2\eta)\tau_{\eta\lambda}+n^2(n^2-1)\tau_\lambda\right]_{\lambda=0}
+0=D_0-1
+0=D_1(\eta,0)-\left(\frac{\eta^{5}}{5} + \frac{\eta^{4}}{2} + \frac{\eta^{3}}{3}\right)
+
+Third order at \eta=1
+0=2160\tau_3-(1 - \lambda) (\lambda^{2} - 254 \lambda + 1)
+0=\lambda_{1,3}-\left(127 - 48 \sqrt{7}\right)
+0=A_*+\frac{2 \sqrt{7}}{5}
+0=B_*-\frac{1}{5}
+0=\mu_*-\frac{3 \sqrt{7}}{8}
+0=3A_*+\mu_*(6B_*+2)=-\frac{6 \sqrt{7}}{5}+\frac{9 \sqrt{7}}{20}+\frac{3 \sqrt{7}}{4}
+0=6B_*+3+4\mu_*A_*=\frac{6}{5}+3-\frac{21}{5}
+0=15A_*+\mu_*(20B_*+12)=-6 \sqrt{7}+\frac{3 \sqrt{7}}{2}+\frac{9 \sqrt{7}}{2}
+0=\mathscr R_3(1)-\frac{10 \sqrt{7} + 46}{6 \sqrt{7} + 18}
+0=\sigma_3(1)-\frac{4 \sqrt{7} + 36}{10 \sqrt{7} + 46}
+0=\theta\mathcal P_3'-\mathcal P_3+\mathcal P_3(0)-8\theta^2/15
+
+Endpoint sums at \eta=1, \lambda=\lambda_{1,n}
+0=P_{1}(1)^2-(1+\lambda)P_{1}(0)^2+\lambda P_{1}(-1)^2=1-2+1
+0=\eta P_{1}(\eta)^2-\lambda P_{1}(-1)^2
+0=P_{2}(1)^2-(1+\lambda)P_{2}(0)^2+\lambda P_{2}(-1)^2=\bigl(\frac{4}{3} - \frac{2 \sqrt{3}}{3}\bigr)-\bigl(\frac{8}{3} - \frac{4 \sqrt{3}}{3}\bigr)+\bigl(\frac{4}{3} - \frac{2 \sqrt{3}}{3}\bigr)
+0=\eta P_{2}(\eta)^2-\lambda P_{2}(-1)^2
+0=P_{3}(1)^2-(1+\lambda)P_{3}(0)^2+\lambda P_{3}(-1)^2=\bigl(\frac{64}{25} - \frac{24 \sqrt{7}}{25}\bigr)-\bigl(\frac{128}{25} - \frac{48 \sqrt{7}}{25}\bigr)+\bigl(\frac{64}{25} - \frac{24 \sqrt{7}}{25}\bigr)
+0=\eta P_{3}(\eta)^2-\lambda P_{3}(-1)^2
+
+Eigenvalue derivatives at \eta=1
+0=P_{1}(1)^2-\lambda'_{1,1}(1)\int_{-1}^{0}P_{1}(u)^2\,\mathrm du
+0=\lambda'_{1,1}(1)-1
+0=P_{2}(1)^2-\lambda'_{1,2}(1)\int_{-1}^{0}P_{2}(u)^2\,\mathrm du
+0=\lambda'_{1,2}(1)-\left(14 - 8 \sqrt{3}\right)
+0=P_{3}(1)^2-\lambda'_{1,3}(1)\int_{-1}^{0}P_{3}(u)^2\,\mathrm du
+0=\lambda'_{1,3}(1)-\frac{3048 - 1152 \sqrt{7}}{7}
+
+Normalized borders at \eta=\theta=1
+0=J^{[1]}(z)-z
+0=J^{[2]}(z)-\frac{z (2 z^{2} - 6 - \sqrt{3})}{6}
+0=J^{[3]}(z)-\frac{z (12 z^{4} - z^{2} (4 \sqrt{7} + 40) + 12 \sqrt{7} + 63)}{60}
+
+Values at 1, x=\sqrt{3/2}, y=1/\sqrt2
+0=W^{[1]}-1
+0=J_{x}^{[1]}-1
+0=J_{y}^{[1]}-1
+0=W^{[2]}-\left(- \frac{2}{3} - \frac{\sqrt{3}}{6}\right)
+0=J_{x}^{[2]}-\left(- \frac{1}{2} - \frac{\sqrt{3}}{6}\right)
+0=J_{y}^{[2]}-\left(- \frac{5}{6} - \frac{\sqrt{3}}{6}\right)
+0=W^{[3]}-\left(\frac{2 \sqrt{7}}{15} + \frac{7}{12}\right)
+0=J_{x}^{[3]}-\left(\frac{\sqrt{7}}{10} + \frac{1}{2}\right)
+0=J_{y}^{[3]}-\left(\frac{\sqrt{7}}{6} + \frac{23}{30}\right)
+
+Spin and twist magnitude at \eta=\theta=1
+0=q_{1}^2-\frac{1}{2}
+0=|\psi_{1}|-\left(2 - \sqrt{3}\right)
+0=q_{2}^2-\left(\frac{1}{2} - \frac{\sqrt{3}}{4}\right)
+0=|\psi_{2}|-\left(- \frac{4}{11} + \frac{3 \sqrt{3}}{11}\right)
+0=q_{3}^2-\left(\frac{1}{2} - \frac{3 \sqrt{7}}{16}\right)
+0=|\psi_{3}|-\left(\frac{2|q_3|y(23+5\sqrt7)}{35+8\sqrt7+6p_3 x(5+\sqrt7)}\right)
+
+Angular response at \eta=1
+0=\sigma_1(\theta)
+0=\sigma_{1}-1+\mathscr R_{1}^{-1}
+0=\mathcal P_2(\theta)-\left(\frac{2 \theta}{3} + \frac{\sqrt{3}}{3} + 1\right)
+0=\sigma_2(\theta)-\frac{2\theta}{3+\sqrt{3}+2\theta}
+0=\sigma_2\left(\frac{25}{24}\right)-\frac{25}{12 \sqrt{3} + 61}
+0=\sigma_2\left(\frac{9}{40}\right)-\frac{9}{20 \sqrt{3} + 69}
+0=\sigma_{2}-1+\mathscr R_{2}^{-1}
+
+Characteristic polynomials at \eta=1
+0=\frac{\det(A-vB)}{\det A}-\left(1 - v\right)\qquad(m=1)
+0=\frac{\det(A-vB)}{\det A}-\left(v^{2} - 34 v + 1\right)\qquad(m=2)
+0=\frac{\det(A-vB)}{\det A}-(1 - v) (v^{2} - 898 v + 1)\qquad(m=3)
+
+Moment constraints at \eta=3/2, \lambda=1
+0=\ell(u^{1}P_\lambda)\big|_{m=1}=-\frac{19}{24}+\frac{19}{24}
+0=\ell(u^{1}P_\lambda)\big|_{m=2}=-\frac{3002649}{2707520}-\frac{137617}{338440}+\frac{97}{64}
+0=\ell(u^{2}P_\lambda)\big|_{m=2}=-\frac{1462829}{2707520}-\frac{2107713}{2707520}+\frac{211}{160}
+0=\ell(u^{1}P_\lambda)\big|_{m=3}=\frac{47354138897}{64299352880}-\frac{7827039797}{12859870576}-\frac{37205484609}{25719741152}+\frac{211}{160}
+0=\ell(u^{2}P_\lambda)\big|_{m=3}=\frac{69209895311}{192898058640}-\frac{119877293733}{102878964608}-\frac{80931518067}{64299352880}+\frac{793}{384}
+0=\ell(u^{3}P_\lambda)\big|_{m=3}=\frac{353334728693}{514394823040}-\frac{260764010079}{257197411520}-\frac{101388141907}{51439482304}+\frac{2059}{896}
+
+Polynomial tests at d=3/4, \eta=3/2, \lambda=1
+0=\Lambda(\Pi s^k)-\kappa\qquad (m=1,\ 0\le k\le 1)
+0=\Lambda(\Pi s^k)-\kappa\qquad (m=2,\ 0\le k\le 2)
+0=\Lambda(\Pi s^k)-\kappa\qquad (m=3,\ 0\le k\le 3)
+
+Rotation derivatives at \eta=3/2, y=1/2, \lambda=1
+0=\det(s_{i+j})_{0\le i,j\le 1}
+0=\frac{\det(H_0-H_1)}{\det H_1}-\frac{9}{4}\qquad (m=1)
+0=\frac{\det[H_0-(1+v)H_1]}{\det H_1}-\frac{\det(A-vB)}{\det B}\qquad(m=1)
+0=\det(s_{i+j})_{0\le i,j\le 2}
+0=\frac{\det(H_0-H_1)}{\det H_1}-\frac{729}{64}\qquad (m=2)
+0=\frac{\det[H_0-(1+v)H_1]}{\det H_1}-\frac{\det(A-vB)}{\det B}\qquad(m=2)
+0=\det(s_{i+j})_{0\le i,j\le 3}
+0=\frac{\det(H_0-H_1)}{\det H_1}-\frac{531441}{4096}\qquad (m=3)
+0=\frac{\det[H_0-(1+v)H_1]}{\det H_1}-\frac{\det(A-vB)}{\det B}\qquad(m=3)
+
+Two positions with equal positive-order derivatives
+0=\frac57\left(1-\frac{25}{49}\right)-\frac37\left(1-\frac9{49}\right)
+0=J_\lambda(5/7)-J_\lambda(3/7)+\frac{4}{21}
+
+Three endpoints at x=5/3, y=2/5, p=4/5, q=3/5
+0=2\mathsf V^T\mathsf D\mathsf V-\mathsf V-\mathsf V^T,\qquad 1\le n\le4
+0=\mathsf E^T\mathsf D\mathsf E-\mathsf D,\qquad 1\le n\le4
+(\mathsf E_{11},\mathsf E_{12},\mathsf E_{13})\big|_{n=2}=\frac{1}{6803904240479}(-56203903439521,20483101643400,-77645685300000)
+(\mathsf E_{21},\mathsf E_{22},\mathsf E_{23})\big|_{n=2}=\frac{1}{6803904240479}(-20084802921600,15275284380479,-33909737661000)
+(\mathsf E_{31},\mathsf E_{32},\mathsf E_{33})\big|_{n=2}=\frac{1}{6803904240479}(-46230710208000,18326254442040,-65716907939521)
+0=16\mathsf E_{11}^2+9\mathsf E_{21}^2-25\mathsf E_{31}^2-16
+0=16\mathsf E_{11}\mathsf E_{12}+9\mathsf E_{21}\mathsf E_{22}-25\mathsf E_{31}\mathsf E_{32}
+0=16\mathsf E_{11}\mathsf E_{13}+9\mathsf E_{21}\mathsf E_{23}-25\mathsf E_{31}\mathsf E_{33}
+0=16\mathsf E_{12}^2+9\mathsf E_{22}^2-25\mathsf E_{32}^2-9
+0=16\mathsf E_{12}\mathsf E_{13}+9\mathsf E_{22}\mathsf E_{23}-25\mathsf E_{32}\mathsf E_{33}
+0=16\mathsf E_{13}^2+9\mathsf E_{23}^2-25\mathsf E_{33}^2+25
+
+Endpoint derivatives at the same point for n=2
+0=\partial_x(X\mathcal K_{13})+2xq^2 d\mathcal K_{12}\mathcal K_{23}
+0=\partial_y(d\mathcal K_{23})+2yp^2 X\mathcal K_{12}\mathcal K_{13}
+
+Taylor inversion at \lambda_0=\frac{2}{5}
+0=\widehat x_{1}-\frac{5}{3}
+0=\widehat y_{1}-\frac{1}{3}
+0=\widehat x_{2}-\frac{5}{3}
+0=\widehat y_{2}-\frac{1}{3}
+0=\widehat x_{3}-\frac{5}{3}
+0=\widehat y_{3}-\frac{1}{3}
+0=\widehat x_{4}-\frac{5}{3}
+0=\widehat y_{4}-\frac{1}{3}
+
+Taylor inversion at \lambda_0=1
+0=\widehat x_{1}-\frac{7}{5}
+0=\widehat y_{1}-\frac{1}{5}
+0=\mathcal Z_{1}(\lambda_0)
+0=\widehat x_{2}-\frac{7}{5}
+0=\widehat y_{2}-\frac{1}{5}
+0=\widehat x_{3}-\frac{7}{5}
+0=\widehat y_{3}-\frac{1}{5}
+0=\mathcal Z_{3}(\lambda_0)
+0=\widehat x_{4}-\frac{7}{5}
+0=\widehat y_{4}-\frac{1}{5}
+
+Kerr equality and the second-order gap
+0=(g_f+f_R)\psi^2-2Z_{\rm W}^2g_f^3-2Z_{\rm W}^2g_f^3(\mathscr R_n^2-1)
+0=\frac{1-(px)^2}{(1+px)^2}-\frac{1-px}{1+px}\qquad(px=\sqrt{(1+c_R)/2})
+0=12\tau_2-\lambda^2+2\eta(2\eta^2+3\eta+2)\lambda-\eta^4
+0=\lambda_{1,2}(1+\eta+\sqrt{\eta^2+\eta+1})^2-\eta^3
+0=3r_*^2+2(1-\eta)r_*-\eta
+0=\mathscr R_2-1-\frac{2\theta}{\eta+2+\sqrt{\eta^2+\eta+1}}
+
+Gap derivatives
+0=F_*'(b)-\frac{-2+(b-3)/\sqrt{3+b^2}}{(1+b)^2}
+0=\partial_b\log\Delta_{12}-\frac{1}{c-b}+\frac{F_*'(b)}{F_*(b)}
+0=\partial_c\log\Delta_{12}+\frac{1}{1-c}+\frac{1}{c-b}
+
+Common arc   \eta=\theta=1
+n       lambda        |q|        M/a      |psi|      a g_f      ratio
+1  1.000000000   0.707107   1.414214   0.267949   0.267949   1.000000
+2  0.071796770   0.258819   2.070552   0.108741   0.076436   1.422650
+3  0.003937069   0.062623   3.005900   0.028586   0.013364   2.138998
+
+Two points   \eta=1, \lambda=7-4\sqrt{3}
+y       slope       response    order
+5/7     0.18678     0.305681       2
+3/7     0.68236     0.086838       2
+
+PASS  24/24 checks
+Expansions: 30 exact matches. Ernst: 6 exact matches. Unequal weights: nonzero.
+Root derivatives: 84 matches. Fixed-y slices: 72. Crossings: 252. Intervals: 324.
+Point data: 108 recovered, 324 altered inputs rejected.
+Max scaled numerical error: 2.206e-60
